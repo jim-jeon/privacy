@@ -1,0 +1,686 @@
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=utf-8"><title>Terms of Service (이용약관) </title><style>
+/* cspell:disable-file */
+/* webkit printing magic: print all background colors */
+html {
+	-webkit-print-color-adjust: exact;
+}
+* {
+	box-sizing: border-box;
+	-webkit-print-color-adjust: exact;
+}
+
+html,
+body {
+	margin: 0;
+	padding: 0;
+	font-size: 40px; /* 기본 16px에서 18px로 증가 */
+        line-height: 1.6; /* 줄 간격도 약간 증가 */
+	white-space: pre-wrap;
+}
+@media only screen {
+	body {
+		margin: 2em auto;
+		max-width: 900px;
+		color: rgb(55, 53, 47);
+	}
+}
+
+a,
+a.visited {
+	color: inherit;
+	text-decoration: underline;
+}
+
+.pdf-relative-link-path {
+	font-size: 80%;
+	color: #444;
+}
+
+h1,
+h2,
+h3 {
+	letter-spacing: -0.01em;
+	line-height: 1.2;
+	font-weight: 600;
+	margin-bottom: 0;
+}
+
+.page-title {
+	font-size: 2.5rem;
+	font-weight: 700;
+	margin-top: 0;
+	margin-bottom: 0.75em;
+}
+
+h1 {
+	font-size: 1.875rem;
+	margin-top: 1.875rem;
+}
+
+h2 {
+	font-size: 1.5rem;
+	margin-top: 1.5rem;
+}
+
+h3 {
+	font-size: 1.25rem;
+	margin-top: 1.25rem;
+}
+
+.source {
+	border: 1px solid #ddd;
+	border-radius: 3px;
+	padding: 1.5em;
+	word-break: break-all;
+}
+
+.callout {
+	border-radius: 3px;
+	padding: 1rem;
+}
+
+figure {
+	margin: 1.25em 0;
+	page-break-inside: avoid;
+}
+
+figcaption {
+	opacity: 0.5;
+	font-size: 85%;
+	margin-top: 0.5em;
+}
+
+mark {
+	background-color: transparent;
+}
+
+.indented {
+	padding-left: 1.5em;
+}
+
+hr {
+	background: transparent;
+	display: block;
+	width: 100%;
+	height: 1px;
+	visibility: visible;
+	border: none;
+	border-bottom: 1px solid rgba(55, 53, 47, 0.09);
+}
+
+img {
+	max-width: 100%;
+}
+
+@media only print {
+	img {
+		max-height: 100vh;
+		object-fit: contain;
+	}
+}
+
+@page {
+	margin: 1in;
+}
+
+.collection-content {
+	font-size: 0.875rem;
+}
+
+.column-list {
+	display: flex;
+	justify-content: space-between;
+}
+
+.column {
+	padding: 0 1em;
+}
+
+.column:first-child {
+	padding-left: 0;
+}
+
+.column:last-child {
+	padding-right: 0;
+}
+
+.table_of_contents-item {
+	display: block;
+	font-size: 0.875rem;
+	line-height: 1.3;
+	padding: 0.125rem;
+}
+
+.table_of_contents-indent-1 {
+	margin-left: 1.5rem;
+}
+
+.table_of_contents-indent-2 {
+	margin-left: 3rem;
+}
+
+.table_of_contents-indent-3 {
+	margin-left: 4.5rem;
+}
+
+.table_of_contents-link {
+	text-decoration: none;
+	opacity: 0.7;
+	border-bottom: 1px solid rgba(55, 53, 47, 0.18);
+}
+
+table,
+th,
+td {
+	border: 1px solid rgba(55, 53, 47, 0.09);
+	border-collapse: collapse;
+}
+
+table {
+	border-left: none;
+	border-right: none;
+}
+
+th,
+td {
+	font-weight: normal;
+	padding: 0.25em 0.5em;
+	line-height: 1.5;
+	min-height: 1.5em;
+	text-align: left;
+}
+
+th {
+	color: rgba(55, 53, 47, 0.6);
+}
+
+ol,
+ul {
+	margin: 0;
+	margin-block-start: 0.6em;
+	margin-block-end: 0.6em;
+}
+
+li > ol:first-child,
+li > ul:first-child {
+	margin-block-start: 0.6em;
+}
+
+ul > li {
+	list-style: disc;
+}
+
+ul.to-do-list {
+	padding-inline-start: 0;
+}
+
+ul.to-do-list > li {
+	list-style: none;
+}
+
+.to-do-children-checked {
+	text-decoration: line-through;
+	opacity: 0.375;
+}
+
+ul.toggle > li {
+	list-style: none;
+}
+
+ul {
+	padding-inline-start: 1.7em;
+}
+
+ul > li {
+	padding-left: 0.1em;
+}
+
+ol {
+	padding-inline-start: 1.6em;
+}
+
+ol > li {
+	padding-left: 0.2em;
+}
+
+.mono ol {
+	padding-inline-start: 2em;
+}
+
+.mono ol > li {
+	text-indent: -0.4em;
+}
+
+.toggle {
+	padding-inline-start: 0em;
+	list-style-type: none;
+}
+
+/* Indent toggle children */
+.toggle > li > details {
+	padding-left: 1.7em;
+}
+
+.toggle > li > details > summary {
+	margin-left: -1.1em;
+}
+
+.selected-value {
+	display: inline-block;
+	padding: 0 0.5em;
+	background: rgba(206, 205, 202, 0.5);
+	border-radius: 3px;
+	margin-right: 0.5em;
+	margin-top: 0.3em;
+	margin-bottom: 0.3em;
+	white-space: nowrap;
+}
+
+.collection-title {
+	display: inline-block;
+	margin-right: 1em;
+}
+
+.page-description {
+	margin-bottom: 2em;
+}
+
+.simple-table {
+	margin-top: 1em;
+	font-size: 0.875rem;
+	empty-cells: show;
+}
+.simple-table td {
+	height: 29px;
+	min-width: 120px;
+}
+
+.simple-table th {
+	height: 29px;
+	min-width: 120px;
+}
+
+.simple-table-header-color {
+	background: rgb(247, 246, 243);
+	color: black;
+}
+.simple-table-header {
+	font-weight: 500;
+}
+
+time {
+	opacity: 0.5;
+}
+
+.icon {
+	display: inline-block;
+	max-width: 1.2em;
+	max-height: 1.2em;
+	text-decoration: none;
+	vertical-align: text-bottom;
+	margin-right: 0.5em;
+}
+
+img.icon {
+	border-radius: 3px;
+}
+
+.user-icon {
+	width: 1.5em;
+	height: 1.5em;
+	border-radius: 100%;
+	margin-right: 0.5rem;
+}
+
+.user-icon-inner {
+	font-size: 0.8em;
+}
+
+.text-icon {
+	border: 1px solid #000;
+	text-align: center;
+}
+
+.page-cover-image {
+	display: block;
+	object-fit: cover;
+	width: 100%;
+	max-height: 30vh;
+}
+
+.page-header-icon {
+	font-size: 3rem;
+	margin-bottom: 1rem;
+}
+
+.page-header-icon-with-cover {
+	margin-top: -0.72em;
+	margin-left: 0.07em;
+}
+
+.page-header-icon img {
+	border-radius: 3px;
+}
+
+.link-to-page {
+	margin: 1em 0;
+	padding: 0;
+	border: none;
+	font-weight: 500;
+}
+
+p > .user {
+	opacity: 0.5;
+}
+
+td > .user,
+td > time {
+	white-space: nowrap;
+}
+
+input[type="checkbox"] {
+	transform: scale(1.5);
+	margin-right: 0.6em;
+	vertical-align: middle;
+}
+
+p {
+	margin-top: 0.5em;
+	margin-bottom: 0.5em;
+}
+
+.image {
+	border: none;
+	margin: 1.5em 0;
+	padding: 0;
+	border-radius: 0;
+	text-align: center;
+}
+
+.code,
+code {
+	background: rgba(135, 131, 120, 0.15);
+	border-radius: 3px;
+	padding: 0.2em 0.4em;
+	border-radius: 3px;
+	font-size: 85%;
+	tab-size: 2;
+}
+
+code {
+	color: #eb5757;
+}
+
+.code {
+	padding: 1.5em 1em;
+}
+
+.code-wrap {
+	white-space: pre-wrap;
+	word-break: break-all;
+}
+
+.code > code {
+	background: none;
+	padding: 0;
+	font-size: 100%;
+	color: inherit;
+}
+
+blockquote {
+	font-size: 1.25em;
+	margin: 1em 0;
+	padding-left: 1em;
+	border-left: 3px solid rgb(55, 53, 47);
+}
+
+.bookmark {
+	text-decoration: none;
+	max-height: 8em;
+	padding: 0;
+	display: flex;
+	width: 100%;
+	align-items: stretch;
+}
+
+.bookmark-title {
+	font-size: 0.85em;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	height: 1.75em;
+	white-space: nowrap;
+}
+
+.bookmark-text {
+	display: flex;
+	flex-direction: column;
+}
+
+.bookmark-info {
+	flex: 4 1 180px;
+	padding: 12px 14px 14px;
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+}
+
+.bookmark-image {
+	width: 33%;
+	flex: 1 1 180px;
+	display: block;
+	position: relative;
+	object-fit: cover;
+	border-radius: 1px;
+}
+
+.bookmark-description {
+	color: rgba(55, 53, 47, 0.6);
+	font-size: 0.75em;
+	overflow: hidden;
+	max-height: 4.5em;
+	word-break: break-word;
+}
+
+.bookmark-href {
+	font-size: 0.75em;
+	margin-top: 0.25em;
+}
+
+.sans { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol"; }
+.code { font-family: "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace; }
+.serif { font-family: Lyon-Text, Georgia, ui-serif, serif; }
+.mono { font-family: iawriter-mono, Nitti, Menlo, Courier, monospace; }
+.pdf .sans { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol", 'Twemoji', 'Noto Color Emoji', 'Noto Sans CJK JP'; }
+.pdf:lang(zh-CN) .sans { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol", 'Twemoji', 'Noto Color Emoji', 'Noto Sans CJK SC'; }
+.pdf:lang(zh-TW) .sans { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol", 'Twemoji', 'Noto Color Emoji', 'Noto Sans CJK TC'; }
+.pdf:lang(ko-KR) .sans { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol", 'Twemoji', 'Noto Color Emoji', 'Noto Sans CJK KR'; }
+.pdf .code { font-family: Source Code Pro, "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK JP'; }
+.pdf:lang(zh-CN) .code { font-family: Source Code Pro, "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK SC'; }
+.pdf:lang(zh-TW) .code { font-family: Source Code Pro, "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK TC'; }
+.pdf:lang(ko-KR) .code { font-family: Source Code Pro, "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK KR'; }
+.pdf .serif { font-family: PT Serif, Lyon-Text, Georgia, ui-serif, serif, 'Twemoji', 'Noto Color Emoji', 'Noto Serif CJK JP'; }
+.pdf:lang(zh-CN) .serif { font-family: PT Serif, Lyon-Text, Georgia, ui-serif, serif, 'Twemoji', 'Noto Color Emoji', 'Noto Serif CJK SC'; }
+.pdf:lang(zh-TW) .serif { font-family: PT Serif, Lyon-Text, Georgia, ui-serif, serif, 'Twemoji', 'Noto Color Emoji', 'Noto Serif CJK TC'; }
+.pdf:lang(ko-KR) .serif { font-family: PT Serif, Lyon-Text, Georgia, ui-serif, serif, 'Twemoji', 'Noto Color Emoji', 'Noto Serif CJK KR'; }
+.pdf .mono { font-family: PT Mono, iawriter-mono, Nitti, Menlo, Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK JP'; }
+.pdf:lang(zh-CN) .mono { font-family: PT Mono, iawriter-mono, Nitti, Menlo, Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK SC'; }
+.pdf:lang(zh-TW) .mono { font-family: PT Mono, iawriter-mono, Nitti, Menlo, Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK TC'; }
+.pdf:lang(ko-KR) .mono { font-family: PT Mono, iawriter-mono, Nitti, Menlo, Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK KR'; }
+.highlight-default {
+	color: rgba(50, 48, 44, 1);
+}
+.highlight-gray {
+	color: rgba(115, 114, 110, 1);
+	fill: rgba(115, 114, 110, 1);
+}
+.highlight-brown {
+	color: rgba(159, 107, 83, 1);
+	fill: rgba(159, 107, 83, 1);
+}
+.highlight-orange {
+	color: rgba(217, 115, 13, 1);
+	fill: rgba(217, 115, 13, 1);
+}
+.highlight-yellow {
+	color: rgba(203, 145, 47, 1);
+	fill: rgba(203, 145, 47, 1);
+}
+.highlight-teal {
+	color: rgba(68, 131, 97, 1);
+	fill: rgba(68, 131, 97, 1);
+}
+.highlight-blue {
+	color: rgba(51, 126, 169, 1);
+	fill: rgba(51, 126, 169, 1);
+}
+.highlight-purple {
+	color: rgba(144, 101, 176, 1);
+	fill: rgba(144, 101, 176, 1);
+}
+.highlight-pink {
+	color: rgba(193, 76, 138, 1);
+	fill: rgba(193, 76, 138, 1);
+}
+.highlight-red {
+	color: rgba(205, 60, 58, 1);
+	fill: rgba(205, 60, 58, 1);
+}
+.highlight-default_background {
+	color: rgba(50, 48, 44, 1);
+}
+.highlight-gray_background {
+	background: rgba(248, 248, 247, 1);
+}
+.highlight-brown_background {
+	background: rgba(244, 238, 238, 1);
+}
+.highlight-orange_background {
+	background: rgba(251, 236, 221, 1);
+}
+.highlight-yellow_background {
+	background: rgba(251, 243, 219, 1);
+}
+.highlight-teal_background {
+	background: rgba(237, 243, 236, 1);
+}
+.highlight-blue_background {
+	background: rgba(231, 243, 248, 1);
+}
+.highlight-purple_background {
+	background: rgba(248, 243, 252, 1);
+}
+.highlight-pink_background {
+	background: rgba(252, 241, 246, 1);
+}
+.highlight-red_background {
+	background: rgba(253, 235, 236, 1);
+}
+.block-color-default {
+	color: inherit;
+	fill: inherit;
+}
+.block-color-gray {
+	color: rgba(115, 114, 110, 1);
+	fill: rgba(115, 114, 110, 1);
+}
+.block-color-brown {
+	color: rgba(159, 107, 83, 1);
+	fill: rgba(159, 107, 83, 1);
+}
+.block-color-orange {
+	color: rgba(217, 115, 13, 1);
+	fill: rgba(217, 115, 13, 1);
+}
+.block-color-yellow {
+	color: rgba(203, 145, 47, 1);
+	fill: rgba(203, 145, 47, 1);
+}
+.block-color-teal {
+	color: rgba(68, 131, 97, 1);
+	fill: rgba(68, 131, 97, 1);
+}
+.block-color-blue {
+	color: rgba(51, 126, 169, 1);
+	fill: rgba(51, 126, 169, 1);
+}
+.block-color-purple {
+	color: rgba(144, 101, 176, 1);
+	fill: rgba(144, 101, 176, 1);
+}
+.block-color-pink {
+	color: rgba(193, 76, 138, 1);
+	fill: rgba(193, 76, 138, 1);
+}
+.block-color-red {
+	color: rgba(205, 60, 58, 1);
+	fill: rgba(205, 60, 58, 1);
+}
+.block-color-default_background {
+	color: inherit;
+	fill: inherit;
+}
+.block-color-gray_background {
+	background: rgba(248, 248, 247, 1);
+}
+.block-color-brown_background {
+	background: rgba(244, 238, 238, 1);
+}
+.block-color-orange_background {
+	background: rgba(251, 236, 221, 1);
+}
+.block-color-yellow_background {
+	background: rgba(251, 243, 219, 1);
+}
+.block-color-teal_background {
+	background: rgba(237, 243, 236, 1);
+}
+.block-color-blue_background {
+	background: rgba(231, 243, 248, 1);
+}
+.block-color-purple_background {
+	background: rgba(248, 243, 252, 1);
+}
+.block-color-pink_background {
+	background: rgba(252, 241, 246, 1);
+}
+.block-color-red_background {
+	background: rgba(253, 235, 236, 1);
+}
+.select-value-color-uiBlue { background-color: undefined; }
+.select-value-color-pink { background-color: rgba(225, 136, 179, 0.27); }
+.select-value-color-purple { background-color: rgba(168, 129, 197, 0.27); }
+.select-value-color-green { background-color: rgba(123, 183, 129, 0.27); }
+.select-value-color-gray { background-color: rgba(84, 72, 49, 0.15); }
+.select-value-color-translucentGray { background-color: undefined; }
+.select-value-color-orange { background-color: rgba(224, 124, 57, 0.27); }
+.select-value-color-brown { background-color: rgba(210, 162, 141, 0.35); }
+.select-value-color-red { background-color: rgba(244, 171, 159, 0.4); }
+.select-value-color-yellow { background-color: rgba(236, 191, 66, 0.39); }
+.select-value-color-blue { background-color: rgba(93, 165, 206, 0.27); }
+.select-value-color-pageGlass { background-color: undefined; }
+.select-value-color-washGlass { background-color: undefined; }
+
+.checkbox {
+	display: inline-flex;
+	vertical-align: text-bottom;
+	width: 16;
+	height: 16;
+	background-size: 16px;
+	margin-left: 2px;
+	margin-right: 5px;
+}
+
+.checkbox-on {
+	background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2016%2016%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0A%3Crect%20width%3D%2216%22%20height%3D%2216%22%20fill%3D%22%2358A9D7%22%2F%3E%0A%3Cpath%20d%3D%22M6.71429%2012.2852L14%204.9995L12.7143%203.71436L6.71429%209.71378L3.28571%206.2831L2%207.57092L6.71429%2012.2852Z%22%20fill%3D%22white%22%2F%3E%0A%3C%2Fsvg%3E");
+}
+
+.checkbox-off {
+	background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2016%2016%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0A%3Crect%20x%3D%220.75%22%20y%3D%220.75%22%20width%3D%2214.5%22%20height%3D%2214.5%22%20fill%3D%22white%22%20stroke%3D%22%2336352F%22%20stroke-width%3D%221.5%22%2F%3E%0A%3C%2Fsvg%3E");
+}
+	
+</style></head>
+<body>
+	<article id="21ea6b64-419c-8061-989c-d2cec5211868" class="page sans"><header><div class="page-header-icon undefined"><span class="icon">📜</span></div><h1 class="page-title"><code>서비스 이용약관</code></h1><p class="page-description"></p></header><div class="page-body">
+		<p id="248a6b64-419c-8033-be63-dd119780af46" class=""><strong>서비스 이용약관</strong></p><p id="248a6b64-419c-80e5-8b92-d15a949a8f00" class="">본 서비스 이용약관(이하 “약관”)은 <mark class="highlight-red"><mark class="highlight-yellow_background">Tyrell Inc.(이하 “Tyrell”)가</mark></mark> <a href="http://www.tyrell.kr/">www.tyrell.kr</a> 및 그 하위 도메인(이하 “웹사이트”), iOS 및 Android용 cochi 모바일 애플리케이션(이하 “앱”)을 통해 제공되는 소프트웨어, 콘텐츠 및 서비스(총칭하여 “서비스”)의 접근 및 이용을 규율합니다.</p><p id="248a6b64-419c-8046-be19-d2e6842f8edd" class="">서비스를 이용하기 전에 본 약관을 주의 깊게 읽어주시기 바랍니다.</p><p id="248a6b64-419c-80f7-895f-cfb195c45d3b" class="">서비스에 접근하거나 이용함으로써 귀하는 본 약관 및 관련 법률과 규정을 준수할 것에 동의하게 됩니다. 본 약관은 모든 방문자, 사용자 및 서비스에 접근하거나 이용하는 사람에게 적용됩니다.</p><p id="248a6b64-419c-80ba-9f35-c33499ac524a" class="">“기기”는 컴퓨터, 스마트폰, 태블릿 등 서비스를 이용하는 데 사용되는 모든 장치를 의미하며, “귀하” <mark class="highlight-red"><mark class="highlight-yellow_background">또는 “이용자”</mark></mark>는 서비스를 이용하는 개인을 지칭합니다. </p><p id="248a6b64-419c-80ed-a78a-c9f71fcaeee0" class="">본 약관에 동의하지 않으실 경우, 서비스를 이용하실 수 없습니다.</p><p id="248a6b64-419c-804c-8a9a-d3ec597021e1" class="">본 약관 또는 서비스와 관련된 문의는 official@tyrell.kr로 연락해주시기 바랍니다.</p><p id="248a6b64-419c-80b3-988a-cb5652374c89" class=""><strong>주의:</strong> 본 약관에는 강제적 중재조항이 포함되어 있습니다. 특정 유형의 분쟁을 제외하고, 귀하와 <mark class="highlight-red"><mark class="highlight-yellow_background">“Tyrell”은</mark></mark> 본 약관 또는 서비스 이용과 관련된 분쟁을 최종적이고 구속력 있는 중재를 통해 해결하며, 집단소송에 참여할 권리를 포기합니다.</p><hr id="248a6b64-419c-80fe-8c55-f1b102d8f1f7"><h3 id="248a6b64-419c-80c6-9f45-d9b4deda3a40" class="">1. 서비스 개요</h3><h3 id="248a6b64-419c-806b-a50a-f04dde4c9914" class=""><mark class="highlight-red"><mark class="highlight-yellow_background">1.1 서비스 개념 및 주의사항 </mark></mark></h3><p id="248a6b64-419c-800b-93be-d658c3f5f24d" class=""><mark class="highlight-red"><mark class="highlight-yellow_background">“Tyrell”은 “Website” 및 “App”을 통해 귀하에게 “cochi” 서비스를 제공합니다. </mark></mark>“cochi”는 인공지능 기반 서비스로, 사용자의 목표와 장애물에 따라 업무를 관리 및 조직할 수 있도록 돕습니다. 텍스트 및 음성 인터페이스를 통해 상호작용 서비스를 제공합니다.</p><p id="248a6b64-419c-80f6-9cc8-c5443ca56aa0" class="">“cochi”는 인공지능 기술을 활용하여 목표 설정, 작업 제안 및 피드백을 지원합니다. <mark class="highlight-red"><mark class="highlight-yellow_background">“cochi”를 통해 제공되는 정보는</mark></mark> 일반적인 참고 용도로만 제공되며, <mark class="highlight-red"><mark class="highlight-yellow_background">해당 정보는</mark></mark><mark class="highlight-red"> </mark>개인적·전문적·법적 조언으로 해석되어서는 안 됩니다.</p><h3 id="248a6b64-419c-8077-ac48-c7020461d23e" class=""><mark class="highlight-red"><mark class="highlight-yellow_background">1.2 </mark></mark>서비스 변경</h3><p id="248a6b64-419c-807b-b93e-f25b303f92b1" class=""><mark class="highlight-red"><mark class="highlight-yellow_background">“Tyrell”은</mark></mark> 언제든지 서비스(또는 일부)를 일시적 또는 영구적으로 변경하거나 중단할 수 있는 권리를 보유합니다. 귀하는 이러한 변경, 중단에 대해 <mark class="highlight-red"><mark class="highlight-yellow_background">“Tyrell”이</mark></mark> 귀하 또는 제3자에게 책임을 지지 않음에 동의합니다.</p><hr id="248a6b64-419c-80ab-a3cd-e8f0a000b5c0"><h3 id="248a6b64-419c-806a-841a-e678c144fad0" class="">2. 회원가입 및 결제</h3><h3 id="248a6b64-419c-8031-ab92-e9f127a2d830" class="">2.1 회원가입</h3><p id="248a6b64-419c-8047-8392-e1388d134e24" class="">서비스에 접근하기 위해서는 cochi 계정을 등록해야 합니다. 귀하는 등록 시 정확하고 최신의 정보를 제공하고 유지할 것에 동의합니다. 해당 정보는 <mark class="highlight-red"><mark class="highlight-yellow_background">“Tyrell”의 </mark></mark>개인정보처리방침에 따라 처리됩니다.</p><h3 id="248a6b64-419c-80c1-b631-ca9c5b7a58cb" class="">2.2 계정 책임</h3><p id="248a6b64-419c-80b0-99a2-ecba354323bc" class="">귀하는 계정 및 비밀번호 보안에 대한 전적인 책임이 있으며, 귀하의 계정을 통한 모든 활동에 책임을 집니다.</p><div class="indented"><p id="248a6b64-419c-8006-b72c-fbe30a8e667f" class="">(a) 무단 사용이나 보안 침해 발생 시 즉시 <mark class="highlight-red"><mark class="highlight-yellow_background">“Tyrell”</mark></mark>에 통지해야 합니다.</p><p id="248a6b64-419c-80da-8628-cf829aaa3a14" class="">(b) 각 세션 종료 시 로그아웃을 완료해야 합니다.</p></div><p></p><p id="248a6b64-419c-8071-aa34-e8869f05ca5b" class="">귀하가 본 조항을 준수하지 않음으로 인해 발생하는 손해나 손실에 대해 “Tyrell”은 어떠한 책임도 지지 않습니다.</p><h3 id="248a6b64-419c-8085-9be3-d7b130c38bec" class="">2.3 회원 혜택</h3><p id="248a6b64-419c-80f4-beb3-efd37852d15a" class="">“cochi” 회원은 비회원이 이용할 수 없는 기능과 콘텐츠에 접근할 수 있습니다. </p><p id="248a6b64-419c-8029-8436-ee30f6d1da08" class="">회원 가입 시 이메일을 통해 홍보, 설문조사 및 서비스 관련 커뮤니케이션을 수신하는 것에 동의하며, 언제든지 수신 거부할 수 있습니다. 회원권 및 구독은 타인에게 양도, 판매, 이전될 수 없습니다.</p><h3 id="248a6b64-419c-80cf-be3d-eb8552ff96ee" class="">2.4 유료 구독 서비스</h3><p id="248a6b64-419c-80e4-9763-cb67a15de5a0" class=""><strong>2.4.1 월간 및 연간 플랜:</strong></p><p id="248a6b64-419c-809a-ad8f-f03482458def" class=""><mark class="highlight-red"><mark class="highlight-yellow_background">“Tyrell”은 “cochi” 서비스와 관련하여</mark></mark> Apple App Store 및 Google Play Store를 통해 월간/연간 구독 플랜을 제공하며, 각 스토어의 정책을 따릅니다.</p><p id="248a6b64-419c-8044-b7e4-fdb482851805" class=""><strong>2.4.2 환불:</strong></p><p id="248a6b64-419c-80c8-bea7-fbdbbf0508f3" class="">구독 서비스에 대한 환불 정책은 각 스토어의 정책을 따릅니다. </p><ul id="248a6b64-419c-802d-bce0-c2da21fae87e" class="bulleted-list"><li style="list-style-type:disc">Apple App Store: Apple 미디어 서비스 약관 참조. 일부 구매는 환불 불가할 수 있음.</li></ul><ul id="248a6b64-419c-80a5-9d78-f10783dd40e6" class="bulleted-list"><li style="list-style-type:disc">Google Play Store: 일반적으로 구매 후 48시간 이내 환불 가능.</li></ul><p id="248a6b64-419c-80fa-a3b7-d5e027b3e9de" class="">EU 거주자는 14일 이내 환불 요청 가능하나, 즉시 디지털 콘텐츠 접근을 동의한 경우 제한될 수 있음.</p><h3 id="248a6b64-419c-8034-bd52-c8454eafbc55" class="">2.5 미성년자</h3><p id="248a6b64-419c-803c-bc9b-f0a747390c6a" class="">14세 미만 아동은 보호자의 동의 없이 서비스를 이용할 수 없습니다. 보호자의 동의 없이 이루어진 결제는 취소 또는 환불 대상이 될 수 있습니다.</p><h3 id="248a6b64-419c-803a-ae79-f17aa7cc6240" class="">2.6 기기 요건</h3><p id="248a6b64-419c-802b-9708-f3cde7a6ba3f" class="">“cochi” 서비스를 모바일 앱에서 이용할 경우, 웹사이트 및 앱스토어에 명시된 최소 시스템 요구사항을 충족해야 합니다.</p><h3 id="248a6b64-419c-80c1-b19f-c4fc27c4c14c" class="">2.7 무료 체험</h3><p id="248a6b64-419c-80e3-8aab-dd132336d918" class=""><mark class="highlight-red"><mark class="highlight-yellow_background">“Tyrell”은 “cochi” 서비스에 대해 </mark></mark>신규 사용자에게 제한된 기간(예: 7일) 동안 프리미엄 기능을 무료로 체험할 수 있는 기회를 제공할 수 있습니다.</p><p id="248a6b64-419c-8039-a2f3-f352fbedbea1" class="">무료 체험 기간이 종료되면, 사용자는 프리미엄 기능을 계속 사용하기 위해 직접 유료 구독을 선택하거나 결제를 해야 합니다. 사용자가 명시적으로 유료 플랜을 선택하지 않는 한 자동 결제가 발생하지 않습니다. 사용자가 구독하지 않을 경우, 체험 기간 이후 프리미엄 기능에 대한 접근이 제한되거나 비활성화될 수 있습니다.</p><p id="248a6b64-419c-80ed-abba-cf7d37630791" class="">사용자당 1회 무료 체험이 기본이며, 남용이 의심되는 경우 <mark class="highlight-red"><mark class="highlight-yellow_background">“Tyrell”은</mark></mark> 이용 제한 권한을 가집니다.</p><h3 id="248a6b64-419c-805f-853a-c7f4a9f85de5" class="">3. 서비스 해지</h3><h3 id="248a6b64-419c-8092-90c4-c588204bec7e" class="">3.1 이용자에 의한 해지</h3><p id="248a6b64-419c-804c-a71a-cbffb6680b2d" class="">귀하는 앱을 통해 언제든지 계정을 삭제하고 회원 자격을 해지할 수 있습니다. 이 조치는 되돌릴 수 없습니다. 계정 삭제 시 대부분의 사용자 데이터는 시스템에서 제거되며, 일부 데이터는 관련 법률 준수를 위해 제한된 기간 동안 보관될 수 있습니다.</p><p id="248a6b64-419c-80cd-bf67-ebe09aa516b6" class="">구독은 결제 주기 종료 시까지 유효하며, 계정을 삭제하지 않고도 유료 구독을 해지할 수 있습니다. 해지는 다음 결제 주기부터 효력이 발생합니다. App Store 또는 Google Play를 통해 구독한 경우, 해당 플랫폼의 구독 관리 기능을 통해 해지해야 합니다.</p><h3 id="248a6b64-419c-8014-a308-c5d2e773786d" class="">3.2 <mark class="highlight-red"><mark class="highlight-yellow_background">“Tyrell”</mark></mark>에 의한 해지</h3><p id="248a6b64-419c-80e7-af9e-e5a72130ac5c" class=""><mark class="highlight-red"><mark class="highlight-yellow_background">“Tyrell”은</mark></mark> 귀하가 사기 행위 또는 약관을 위반한 경우, 사전 통보 없이 서비스 이용을 정지하거나 계정을 해지할 수 있습니다.</p><hr id="248a6b64-419c-8012-80f5-c1cdaccbb2d4"><h3 id="248a6b64-419c-80c5-9038-c1e9d6693f28" class="">4. 사용 및 저장에 관한 일반 정책</h3><p id="248a6b64-419c-80ce-91a1-ee5b7180f84d" class="">귀하는 <mark class="highlight-red"><mark class="highlight-yellow_background">“Tyrell”이</mark></mark> 서비스 사용과 관련하여 일반적인 운영 정책(최대 보존 기간, 저장 용량 등)을 설정할 수 있음을 인정합니다.</p><p id="248a6b64-419c-8023-8778-c9d9d4a2c624" class=""><mark class="highlight-red"><mark class="highlight-yellow_background">“Tyrell”은</mark></mark> 데이터 삭제 또는 저장 실패에 대해 책임지지 않으며, 장기간 활동이 없는 계정은 비활성화될 수 있습니다.</p><hr id="248a6b64-419c-80c5-b135-ffaeffea59b6"><h3 id="248a6b64-419c-80b9-b4fe-f1c9c756affb" class="">5. 모바일 서비스</h3><p id="248a6b64-419c-8022-bc6d-fef6c2137277" class="">일부 서비스는 모바일 기기를 통해 제공되며, 통신사 요금 및 데이터 요금이 발생할 수 있습니다. 특정 모바일 서비스는 일부 기기 또는 통신사에서는 지원되지 않을 수 있습니다.</p><p id="248a6b64-419c-80d2-9009-c37fb2f93472" class=""><mark class="highlight-default_background">귀하는 모바일 서비스를 이용함으로써</mark><mark class="highlight-red"><mark class="highlight-yellow_background"> “cochi” 서비스 이용에 있어서 필수적인 </mark></mark><mark class="highlight-default_background">SMS, MMS 등의 기술을 통한 커뮤니케이션 수신에 동의하며, </mark>전화번호 변경 시 즉시 계정 정보를 업데이트해야 합니다. <mark class="highlight-red"><mark class="highlight-yellow_background">귀하가 계정 정보를 최신화 하지 않아 발생하는 문제에 대해서 “Tyrell”은 아무런 책임을 부담하지 않습니다. </mark></mark></p><hr id="248a6b64-419c-804b-b165-f401d6e4ecbf"><h3 id="248a6b64-419c-80ec-9267-da2415a12483" class="">6. 이용 조건</h3><h3 id="248a6b64-419c-807a-a15c-dc33a61bc5ba" class="">6.1 이용자 행위</h3><p id="248a6b64-419c-8072-9458-e12a76efdd1e" class="">귀하는 서비스를 통해 업로드, 전송, 제공하는 콘텐츠(코드, 이미지, 데이터, 텍스트, 음악, 영상, 소프트웨어, 메시지 등)에 대한 책임을 전적으로 집니다.</p><p id="248a6b64-419c-80eb-bf0b-c2b498fac66c" class="">다음 행위는 금지됩니다:</p><ol type="1" id="248a6b64-419c-805a-bd71-c17b43a52557" class="numbered-list" start="1"><li>다음과 같은 콘텐츠를 업로드하거나 배포하는 행위:<ul id="248a6b64-419c-80a1-9d1d-d4fb932c527c" class="bulleted-list"><li style="list-style-type:disc">타인의 지적재산권을 침해하는 콘텐츠</li></ul><ul id="248a6b64-419c-80cf-8d33-da14662ce4aa" class="bulleted-list"><li style="list-style-type:disc">계약 또는 신의성실 의무에 위배되는 콘텐츠</li></ul><ul id="248a6b64-419c-807f-996f-cdd6d99cabc6" class="bulleted-list"><li style="list-style-type:disc">바이러스나 해로운 코드 포함</li></ul><ul id="248a6b64-419c-80f6-88f7-d8d7b269c078" class="bulleted-list"><li style="list-style-type:disc">개인 정보 보호 또는 보안 침해</li></ul><ul id="248a6b64-419c-80fa-bf31-d5f713572776" class="bulleted-list"><li style="list-style-type:disc">스팸, 광고, 판촉성 자료 등</li></ul><ul id="248a6b64-419c-805a-81e8-c87245462ff6" class="bulleted-list"><li style="list-style-type:disc"><mark class="highlight-red"><mark class="highlight-yellow_background">“Tyrell”</mark></mark>이 판단하기에 불법적이거나, 해롭거나, 남용적이거나, 명예를 훼손하거나, 외설적이거나, 괴롭힘을 유발하거나, 그 밖에 부적절한 콘텐츠</li></ul><ul id="248a6b64-419c-80bf-aac8-ce979ae4844a" class="bulleted-list"><li style="list-style-type:disc">다른 사용자의 서비스 이용 방해, <mark class="highlight-red"><mark class="highlight-yellow_background">“Tyrell” </mark></mark>또는 타인에 해를 끼치는 행위</li></ul></li></ol><ol type="1" id="248a6b64-419c-804f-a2d5-dca2752c2e7f" class="numbered-list" start="2"><li>서비스 또는 네트워크 방해</li></ol><ol type="1" id="248a6b64-419c-8029-904f-ed3336c760e1" class="numbered-list" start="3"><li>관련 법령 위반</li></ol><ol type="1" id="248a6b64-419c-80bb-adea-d8f2aeedc62a" class="numbered-list" start="4"><li>타인 사칭 또는 허위 소속 주장</li></ol><ol type="1" id="248a6b64-419c-8079-b36a-dfa2a9a2dad4" class="numbered-list" start="5"><li>타인의 연락처 정보 무단 수집</li></ol><ol type="1" id="248a6b64-419c-80f5-9250-fa707acc6cf4" class="numbered-list" start="6"><li>무단 상업적 사용</li></ol><ol type="1" id="248a6b64-419c-80cf-8ec7-f88ea060e355" class="numbered-list" start="7"><li>범죄 행위 조장 또는 지원</li></ol><ol type="1" id="248a6b64-419c-801b-aa91-c3ac5f3d7a81" class="numbered-list" start="8"><li>무단 방식의 데이터 접근 시도</li></ol><ol type="1" id="248a6b64-419c-805b-ab05-f4585f0755e7" class="numbered-list" start="9"><li><mark class="highlight-red"><mark class="highlight-yellow_background">“Tyrell”</mark></mark>의 기술을 복제하거나 경쟁 서비스를 개발하는 행위</li></ol><ol type="1" id="248a6b64-419c-80c0-a968-ca05423e2d85" class="numbered-list" start="10"><li>리버스 엔지니어링, 디컴파일 등의 <mark class="highlight-red"><mark class="highlight-yellow_background">“Tyrell” </mark></mark>기술 역설계</li></ol><ol type="1" id="248a6b64-419c-80bc-803c-d2efb5564b9c" class="numbered-list" start="11"><li><mark class="highlight-red"><mark class="highlight-yellow_background">“Tyrell”</mark></mark>의 상표, UI, 콘텐츠를 모방, 재사용하는 행위</li></ol><h3 id="248a6b64-419c-8078-bbd5-de453a848f1e" class="">6.2 상업적 이용</h3><p id="248a6b64-419c-8032-ba67-ef535b8e85a0" class="">서비스는 개인, 비상업적 사용을 위해 제공됩니다. “Tyrell”의 명시적인 허가가 없는 한, 귀하는 서비스를 판매, 라이선스, 수정, 복제, 재생산 또는 배포하는 등 상업적인 목적으로 이용하거나 활용하지 않을 것에 동의합니다.</p><hr id="248a6b64-419c-807e-8dc3-c9bddd1457cc"><h3 id="248a6b64-419c-804c-a80e-ded8560cc4e0" class="">7. App Store 및 Google Play 관련 약관</h3><p id="248a6b64-419c-8015-9d46-ec3c4f6c9318" class="">본 약관은 Apple App Store 및 Google Play Store를 통한 앱 사용에도 적용됩니다. 귀하는 다음 사항을 인정합니다:</p><ul id="248a6b64-419c-8049-bd1e-e9ae8254def4" class="bulleted-list"><li style="list-style-type:disc">본 약관은 귀하와 <mark class="highlight-red"><mark class="highlight-yellow_background">“Tyrell”</mark></mark> 간의 계약이며, Apple 또는 Google은 당사자가 아님</li></ul><ul id="248a6b64-419c-80c4-92cd-e5e7c48fb765" class="bulleted-list"><li style="list-style-type:disc">앱은 개인적, 비상업적 사용을 위한 라이선스 제공</li></ul><ul id="248a6b64-419c-800a-b7cd-d58c96a3f719" class="bulleted-list"><li style="list-style-type:disc">Apple과 Google은 앱의 기능이나 유지보수에 대한 책임이 없음</li></ul><ul id="248a6b64-419c-8034-84ad-fda412846696" class="bulleted-list"><li style="list-style-type:disc">환불 및 보증은 각 스토어의 정책에 따르며, 그 외의 이슈사항은 <mark class="highlight-red"><mark class="highlight-yellow_background">“Tyrell”</mark></mark><mark class="highlight-yellow_background">의 책임</mark>에 해당함 </li></ul><ul id="248a6b64-419c-80a5-805f-df24e5f5905c" class="bulleted-list"><li style="list-style-type:disc">앱 사용 시 제3자 약관 준수 필요</li></ul><ul id="248a6b64-419c-8096-be1d-d3921109f075" class="bulleted-list"><li style="list-style-type:disc">Apple 및 Google은 제3자 수혜자로서 본 약관을 귀하에게 강제할 권리 보유</li></ul><hr id="248a6b64-419c-80b0-8fb2-c8a17db9e357"><h3 id="248a6b64-419c-8040-a1d3-c5aa7fdcc856" class="">8. 지식재산권</h3><h3 id="248a6b64-419c-80e4-9b54-e4a91d37bc4e" class="">8.1 서비스 콘텐츠 및 상표</h3><p id="248a6b64-419c-8047-901c-fc218491fac2" class="">서비스를 통해 제공되는 모든 콘텐츠 및 소프트웨어(사용자 생성 콘텐츠 제외)는 지식재산권 보호를 받습니다.</p><p id="248a6b64-419c-805d-804b-d8d2f8016096" class=""><mark class="highlight-red"><mark class="highlight-yellow_background">“Tyrell”</mark></mark>의 서면 동의 없이 수정, 복사, 대여, 판매, 배포, 파생물 작성 등은 금지됩니다. 데이터 스크래핑, 무단 추출도 금지됩니다.</p><p id="248a6b64-419c-805a-ad63-e645b38f741d" class="">“cochi”라는 명칭 및 로고는 <mark class="highlight-red"><mark class="highlight-yellow_background">“Tyrell”</mark></mark>의 상표이며, 무단 사용은 금지됩니다.</p><p id="248a6b64-419c-80b9-8b42-ce3eb3313adf" class="">사용자가 업로드한 콘텐츠는 사용자 본인에게 소유권이 있으며, <mark class="highlight-red"><mark class="highlight-yellow_background">“Tyrell”은</mark></mark> 해당 콘텐츠를 운영, 마케팅, 개선 목적 등으로 활용할 수 있는 비독점적, 전 세계적, 사용료 없는, 양도 가능하고 서브라이선스 가능한 라이선스를 부여받습니다.</p><h3 id="248a6b64-419c-80e9-9b92-dc52685683b0" class="">8.2 제3자 자료</h3><p id="248a6b64-419c-8007-9391-d5b67687c04c" class=""><mark class="highlight-red"><mark class="highlight-yellow_background">“Tyrell”은</mark></mark> 사용자 또는 제3자가 제공한 콘텐츠에 대해 책임지지 않으며, 이를 보증하지 않습니다. 부적절하거나 약관 위반으로 판단되는 콘텐츠는 삭제할 수 있습니다.</p><h3 id="248a6b64-419c-80e6-8022-dcf74b697e28" class="">8.3 사용자 제출</h3><p id="248a6b64-419c-80ab-8153-f02c4908e025" class="">귀하는 <mark class="highlight-red"><mark class="highlight-yellow_background">“Tyrell”</mark></mark>에 콘텐츠나 피드백을 제출함으로써 해당 권리를 소유하고 있음을 보증하며, <mark class="highlight-red"><mark class="highlight-yellow_background">“Tyrell”</mark></mark>가 이를 서비스 운영 목적에 따라 사용, 수정, 배포할 수 있도록 허용합니다.</p><p id="248a6b64-419c-80f4-a478-f194b20db5e7" class=""><mark class="highlight-red"><mark class="highlight-yellow_background">“Tyrell”</mark></mark>은 법률에 따라 요구되거나, 권리 또는 안전을 보호하거나 법적 의무를 이행하기 위해 필요하다고 선의로 판단하는 경우, 콘텐츠를 보존하거나 공개할 수 있습니다.</p><h3 id="248a6b64-419c-8002-87a9-e62e63eac37d" class="">8.4 저작권 침해 신고</h3><p id="248a6b64-419c-8068-9dcf-caecc14a9d91" class=""><mark class="highlight-red"><mark class="highlight-yellow_background">“cochi” 서비스를 이용하는 과정에서</mark></mark> 귀하의 저작권이 침해되었다고 판단되면, 이메일 제목을 “저작권 침해 신고”로 하여 official@tyrell.kr로 알려주시기 바랍니다. 신고 내용에는 아래 정보가 포함되어야 합니다. </p><ul id="248a6b64-419c-8070-916a-dbb57f313dd8" class="bulleted-list"><li style="list-style-type:disc">서명(전자 또는 물리적)</li></ul><ul id="248a6b64-419c-80df-b23a-e6c0679fef0d" class="bulleted-list"><li style="list-style-type:disc">저작권 대상 설명</li></ul><ul id="248a6b64-419c-8066-9bf6-d9777ccab64d" class="bulleted-list"><li style="list-style-type:disc">침해 위치</li></ul><ul id="248a6b64-419c-80cb-9e30-f28e6e1fb50e" class="bulleted-list"><li style="list-style-type:disc">연락처 정보</li></ul><ul id="248a6b64-419c-8009-854a-e72188da32f9" class="bulleted-list"><li style="list-style-type:disc">무단 사용에 대한 선의의 신념</li></ul><ul id="248a6b64-419c-80b7-8241-da8275a58a74" class="bulleted-list"><li style="list-style-type:disc">정보가 정확하다는 진술과 위증에 대한 처벌 동의</li></ul><h3 id="248a6b64-419c-80b6-9491-e8f5e2cd4994" class="">8.5 반론 통지</h3><p id="248a6b64-419c-8064-a3b9-fdbc7975345c" class="">귀하의 콘텐츠가 저작권 문제로 삭제되었으나 이것이 오류라고 판단될 경우, 다음 정보를 포함해 반론 통지를 보낼 수 있습니다:</p><ul id="248a6b64-419c-8012-ad96-c3d79290e367" class="bulleted-list"><li style="list-style-type:disc">서명</li></ul><ul id="248a6b64-419c-802f-8dc9-e685d98b0668" class="bulleted-list"><li style="list-style-type:disc">삭제된 콘텐츠 식별</li></ul><ul id="248a6b64-419c-8067-a8eb-c5a135e608fd" class="bulleted-list"><li style="list-style-type:disc">삭제가 실수라는 선의의 진술</li></ul><ul id="248a6b64-419c-8094-bff4-ce395bf81450" class="bulleted-list"><li style="list-style-type:disc">귀하 거주지 관할 법원에 대한 관할권 동의</li></ul><hr id="248a6b64-419c-8070-8386-de39036c966e"><h3 id="248a6b64-419c-80a9-9b2c-f7a8314b65d1" class="">9. 제3자 웹사이트</h3><p id="248a6b64-419c-809f-8c9d-f3277e0e56bb" class="">서비스에는 제3자 웹사이트 링크가 포함될 수 있습니다. <mark class="highlight-red"><mark class="highlight-yellow_background">“Tyrell”은</mark></mark> 해당 웹사이트의 콘텐츠로 인해 발생하는 손해에 대해 책임을 지지 않으며, 귀하와 제3자간 사이에 발생한 거래는 전적으로 귀하와 제3자 간의 책임입니다.</p><hr id="248a6b64-419c-801c-94eb-cc511bbd69bf"><h3 id="248a6b64-419c-8052-9187-c83ba6c9a771" class="">10. 면책, 책임의 한계</h3><h3 id="248a6b64-419c-801b-928f-fa208c66f976" class="">10.1 면책</h3><p id="248a6b64-419c-8038-9d05-ee5f6cbc1da7" class="">귀하는 귀하의 서비스 이용 및 약관 위반으로 인해 발생하는 모든 클레임, 손해, 책임 등에 대해 <mark class="highlight-red"><mark class="highlight-yellow_background">“Tyrell”</mark></mark> 및 그 계열사, 임직원 및 관계자를 면책하는 데 동의합니다.</p><h3 id="248a6b64-419c-800a-b4b9-d4b3b640b3c1" class="">10.2 책임의 제한</h3><p id="248a6b64-419c-807b-ac63-e6dc038da4bb" class="">법이 허용하는 최대한도 내에서, <mark class="highlight-red"><mark class="highlight-yellow_background">“Tyrell”</mark></mark> 및 그 계열사는 다음으로 인한 간접적, 부수적, 결과적 또는 징벌적 손해에 대해 책임을 지지 않습니다:</p><ul id="248a6b64-419c-8081-a877-f4f83b5e4c02" class="bulleted-list"><li style="list-style-type:disc">서비스 이용 또는 불가</li></ul><ul id="248a6b64-419c-8096-a4b3-ed533513141f" class="bulleted-list"><li style="list-style-type:disc">무단 접근</li></ul><ul id="248a6b64-419c-80ef-a11b-ef36abbbbaa7" class="bulleted-list"><li style="list-style-type:disc">서비스 콘텐츠 이용</li></ul><ul id="248a6b64-419c-80fe-a9ae-ddd125af4e79" class="bulleted-list"><li style="list-style-type:disc">제3자의 행위</li></ul><h3 id="248a6b64-419c-80a0-8d42-c2da6fd13064" class="">10.3 보증의 면책</h3><p id="248a6b64-419c-8042-b470-e5612fa1382e" class="">서비스는 “있는 그대로”, “제공 가능한 상태로” 제공되며, <mark class="highlight-red"><mark class="highlight-yellow_background">“Tyrell”은 </mark></mark>오류 없음, 중단 없음, 신뢰성이나 정확성 보장 등을 포함한 어떠한 보증도 하지 않습니다.</p><hr id="248a6b64-419c-80be-a623-f887d359d0d6"><h3 id="248a6b64-419c-800b-b727-dbed874401fe" class="">11. 분쟁 해결 및 관할</h3><h3 id="248a6b64-419c-80d1-bafb-fef8ef8e94a1" class="">11.1 강제 중재</h3><p id="248a6b64-419c-80a8-b054-f4085dafe0de" class="">귀하와 <mark class="highlight-red"><mark class="highlight-yellow_background">“Tyrell”</mark></mark> 간의 모든 분쟁은 강제적 중재를 통해 해결되며, 본 약관에 동의함으로써 귀하는 배심 재판 및 집단소송 권리를 포기합니다.</p><h3 id="248a6b64-419c-8045-b76d-f5e93015d12a" class="">11.2 집단소송 금지</h3><p id="248a6b64-419c-80e6-8afc-d29bd3f0e3da" class="">귀하는 모든 분쟁은 개별적으로 해결되며, 집단소송 또는 대리 소송으로 진행되지 않는 데에 동의합니다.</p><h3 id="248a6b64-419c-801f-b457-ebd7a2eb7c9a" class="">11.3 비공식 해결 시도</h3><p id="248a6b64-419c-80dd-91df-ecf3fcbe292a" class="">분쟁이 발생한 경우 중재 청구 전, 먼저 official@tyrell.kr로 연락하여 60일간 비공식 해결을 시도해야 합니다.</p><h3 id="248a6b64-419c-80e9-a88b-eee1f4b10ede" class="">11.4 기밀성</h3><p id="248a6b64-419c-8093-b6eb-c6f26f82fa1f" class="">모든 중재 절차 및 관련 자료는 비공개로 유지됩니다.</p><h3 id="248a6b64-419c-8087-9547-e67683459823" class="">11.5 분리가능성</h3><p id="248a6b64-419c-807f-8b0c-ce2dc164d75c" class="">중재 조항 일부가 무효인 경우, 유효한 조항으로 대체되며, 집단소송 금지 조항이 무효일 경우 중재 조항 전체가 무효가 됩니다.</p><h3 id="248a6b64-419c-803b-b63f-e59e8e4448dd" class=""><del>11.6 향후 수정</del></h3><p id="248a6b64-419c-80d6-a88a-fa9315aa8f99" class=""><del>중재 조항 변경이 있을 경우, 귀하는 30일 이내에 서면으로 이를 거부할 수 있습니다.</del></p><hr id="248a6b64-419c-804d-90be-d9a9295440c6"><h3 id="248a6b64-419c-8092-aa97-f5add6818065" class="">12. 기타 조항</h3><h3 id="248a6b64-419c-806f-8178-e06c2ae18243" class="">12.1 해지</h3><p id="248a6b64-419c-80dc-886d-d78512fcbd5f" class=""><mark class="highlight-red"><mark class="highlight-yellow_background">“Tyrell”은</mark></mark> 활동 없음, 약관 위반 등의 사유로 귀하의 계정을 언제든지 사전 통보 없이 정지 또는 해지할 수 있습니다.</p><h3 id="248a6b64-419c-807f-b166-ff65cce9a938" class="">12.2 완전한 합의</h3><p id="248a6b64-419c-80c0-af2c-d059f2654a5d" class="">본 약관은 귀하와 <mark class="highlight-red"><mark class="highlight-yellow_background">“Tyrell”</mark></mark> 간의 완전한 합의를 구성하며, 이전의 모든 합의를 대체합니다.</p><h3 id="248a6b64-419c-8049-8bc6-ccb610631df7" class="">12.3 분리가능성</h3><p id="248a6b64-419c-808e-819c-f4a511613fc6" class="">약관의 일부 조항이 무효가 되더라도, 나머지 조항은 계속 효력을 유지합니다.</p><h3 id="248a6b64-419c-80a2-a824-dd4d51d141a7" class="">12.4 권리 불포기</h3><p id="248a6b64-419c-80a8-a9ed-dde3dfaf9360" class="">약관의 조항을 시행하지 않더라도, 권리를 포기한 것으로 간주되지 않습니다.</p><hr id="248a6b64-419c-800d-8736-e4886927c207"><h3 id="248a6b64-419c-806f-8637-c1278dbf7638" class="">13. 개인정보 보호</h3><p id="248a6b64-419c-8089-8756-ce98fd30d673" class=""><mark class="highlight-red"><mark class="highlight-yellow_background">“Tyrell”은</mark></mark> 귀하의 개인정보를 중요하게 생각합니다. 개인정보 수집 및 이용은 별도의 [개인정보처리방침]에 따릅니다.</p><hr id="248a6b64-419c-8033-a733-f1bb5c7aa857"><h3 id="248a6b64-419c-80fe-8efa-e4419de6891a" class="">14. 연락처</h3><p id="248a6b64-419c-80a0-bb5a-dc1915a55466" class="">약관에 관한 문의 또는 위반 신고는 <mark class="highlight-red"><mark class="highlight-yellow_background">“Tyrell”의</mark></mark> official@tyrell.kr로 보내주시기 바랍니다.</p>
+	
+</div></article></body></html>
